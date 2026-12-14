@@ -1,0 +1,15 @@
+{
+    "id": "flowmodoro",
+    "name": "Flowmodoro",
+    "capabilities": ["daemon", "dankbar-widget"],
+    "category": "productivity",
+    "repo": "https://github.com/JHPG/flowmodoro",
+    "path": "dms",
+    "author": "JHPG",
+    "description": "Focus for as long as you're in flow, then take a break worth a fifth of it.",
+    "dependencies": [],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/JHPG/flowmodoro/main/dms/screenshots/popout.png",
+    "requires_dms": ">=1.6.0"
+}
